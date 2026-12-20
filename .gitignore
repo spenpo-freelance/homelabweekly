@@ -11,6 +11,8 @@
 !.changes/**
 !scripts/
 !scripts/**
+!docs/
+!docs/**
 !.cursor/
 !.cursor/environment.json
 !.cursor/skills/
